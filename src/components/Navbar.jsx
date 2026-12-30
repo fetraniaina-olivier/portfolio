@@ -11,7 +11,7 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="conteneur nav-contenu">
-        <a href="#accueil" className="logo">olivier<span>.</span></a>
+        <a href="#accueil" className="logo">Olivier<span>.</span></a>
         <nav>
           <a href="#projets">Projets</a>
           <a href="#competences">Compétences</a>

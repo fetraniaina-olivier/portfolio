@@ -11,7 +11,7 @@ export default function Hero() {
         <div className="hero">
           <div>
             <p className="statut"><i></i> À la recherche de nouvelles opportunités</p>
-            <p className="bonjour">Bonjour, je suis Olivier <span>↗</span></p>
+            <p className="bonjour">Bonjour, je suis RAZAFIMANDIMBY Fetraniaina Olivier <span>↗</span></p>
             <h1>Des données.<br />Des idées.<br /><span>De l’impact.</span></h1>
             <p className="intro">Data Scientist & Développeur IA, je transforme les données en solutions intelligentes et les idées en applications concrètes.</p>
             <div className="actions">
