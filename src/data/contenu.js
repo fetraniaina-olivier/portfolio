@@ -41,11 +41,11 @@ export const projets = [
     categorie: 'Développement web',
     Icone: Users,
     couleur: 'ciel',
-    client: 'OTIV TONTA',
+    client: 'VOLAMAHASOA SA',
     type: 'Projet de stage',
     annee: '2024–2025',
     titre: 'Gestion du personnel',
-    texte: 'Un logiciel de gestion du personnel développé pour OTIV TONTA Ambohitrarivo.',
+    texte: 'Un logiciel de gestion du personnel développé pour VOLAMAHASOA SA Fianarantsoa.',
     tags: ['Laravel', 'PHP', 'MySQL'],
   },
   {
@@ -75,7 +75,7 @@ export const outils = [
   {
     Icone: Database,
     titre: 'Données & Outils',
-    liste: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQLite', 'Git / GitHub', 'Docker', 'KNIME', 'Figma'],
+    liste: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQLite', 'Git / GitHub', 'Docker&Docker compose', 'jenkins', 'BI', 'KNIME', 'n8n', 'Figma', 'Canva', 'Agile'],
   },
 ]
 
@@ -85,7 +85,7 @@ export const experiences = [
   ['Nov. 2025 — Mars 2026', 'Développeur Full Stack', 'L’Univers de Mme Nadia', 'À distance', 'Boutique en ligne de matériel pédagogique et parcours d’achat complet.'],
   ['Sept. — Déc. 2025', 'Développeur IA', 'CODEL Fianarantsoa', 'Stage', 'Recommandation d’emploi avec NLP et TF-IDF.'],
   ['Juin 2025', 'Data Scientist', 'IDEA Academy', 'Évaluation', 'Collecte par scraping, nettoyage et analyse de données avec KNIME.'],
-  ['Nov. 2024 — Févr. 2025', 'Développeur Web', 'OTIV TONTA Ambohitrarivo', 'Stage', 'Logiciel de gestion du personnel avec Laravel et MySQL.'],
+  ['Nov. 2024 — Févr. 2025', 'Développeur Web', 'VOLAMAHASOA SA Fianarantsoa', 'Stage', 'Logiciel de gestion du personnel avec Laravel et MySQL.'],
 ]
 
 // [date, diplôme, établissement]
@@ -94,4 +94,5 @@ export const formations = [
   ['2025', 'Master 1 · Gouvernance et Ingénierie des Données', 'ENI Fianarantsoa'],
   ['2023 — 2024', 'Master 1 · Mathématique économie', 'Faculté des sciences, Fianarantsoa · Validé'],
   ['2019 — 2023', 'Licence · Mathématique économie', 'Faculté des sciences, Fianarantsoa'],
+  ['2018', 'Baccalauréat · Série C', 'Lycée Tanambe', 'Amparafaravola'],
 ]
