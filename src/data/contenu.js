@@ -94,5 +94,5 @@ export const formations = [
   ['2025', 'Master 1 · Gouvernance et Ingénierie des Données', 'ENI Fianarantsoa'],
   ['2023 — 2024', 'Master 1 · Mathématique économie', 'Faculté des sciences, Fianarantsoa · Validé'],
   ['2019 — 2023', 'Licence · Mathématique économie', 'Faculté des sciences, Fianarantsoa'],
-  ['2018', 'Baccalauréat · Série C', 'Lycée Tanambe', 'Amparafaravola'],
+  ['2018', 'Baccalauréat · Série A', 'Lycée Tanambe', 'Amparafaravola'],
 ]
